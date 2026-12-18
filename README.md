@@ -1,8 +1,8 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Hamsath%20Umar&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=Industrial%20Information%20Technology%20%7C%20Uva%20Wellassa%20University&descSize=16&descAlignY=60&descColor=8b949e&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Hamsath%20Umar&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=Industrial%20Information%20Technology%20%7C%20Uva%20Wellassa%20University&descSize=16&descAlignY=60&descColor=8b949e&animation=fadeIn" alt="Hamsath Umar — Industrial Information Technology student" />
 </div>
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Hey+there!+I%27m+Hamsath+%F0%9F%91%8B;Industrial+IT+Undergraduate+%F0%9F%8E%93;Web+Developer+%7C+Problem+Solver+%F0%9F%92%BB;Based+in+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Hey+there!+I%27m+Hamsath+%F0%9F%91%8B;Industrial+IT+Undergraduate+%F0%9F%8E%93;Web+Developer+%7C+Problem+Solver+%F0%9F%92%BB;Based+in+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0" alt="Hey there! I'm Hamsath — Industrial IT undergraduate, web developer and problem solver based in Sri Lanka" />
 </div>
 ---
  
@@ -22,13 +22,15 @@
 ### 📊 GitHub Stats
  
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=hamsathumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github" height="165" />
+<a href="https://github.com/hamsathumar?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=hamsathumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github" height="165" alt="GitHub statistics for Hamsath Umar" /></a>
 &nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamsathumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165" />
+<a href="https://github.com/hamsathumar?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamsathumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165" alt="Most-used programming languages in Hamsath Umar's public repositories" /></a>
 </div>
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hamsathumar&theme=tokyonight&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=ff6e6e&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
+<a href="https://github.com/hamsathumar?tab=overview"><img src="https://streak-stats.demolab.com/?user=hamsathumar&theme=tokyonight&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=ff6e6e&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub contribution streak for Hamsath Umar" /></a>
 </div>
+
+*If a stats card is temporarily unavailable, see my [GitHub profile and contribution activity](https://github.com/hamsathumar?tab=overview).*
 ---
  
 ### 🛠️ Tech Stack
@@ -97,7 +99,7 @@
 ### 📈 Contribution Activity
  
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hamsathumar&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
+<a href="https://github.com/hamsathumar?tab=overview"><img src="https://github-readme-activity-graph.vercel.app/graph?username=hamsathumar&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Contribution graph for Hamsath Umar" /></a>
 </div>
 ---
  
