@@ -31,6 +31,7 @@
 </div>
 
 *If a stats card is temporarily unavailable, see my [GitHub profile and contribution activity](https://github.com/hamsathumar?tab=overview).*
+
 ---
  
 ### 🛠️ Tech Stack
